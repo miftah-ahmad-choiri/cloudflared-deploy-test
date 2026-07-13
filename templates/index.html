@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASP Ticketing System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Lenovo ASP Ticketing System</h1>
+
+    <div class="card">
+      <h3>Application Status</h3>
+      <p>Server is running successfully.</p>
+      <p>Current Time: {{ current_time }}</p>
+    </div>
+
+    <div class="card">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="/health">Health Check</a></li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

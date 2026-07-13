@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Cloudflare Tunnel credentials (keep config.yml but never commit secrets)
+cloudflared/*.exe
+cloudflared/*.json
+
+# Editor / OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
